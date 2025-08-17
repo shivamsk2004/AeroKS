@@ -1,0 +1,151 @@
+body{
+    /* font-size: 18px!important; */
+    font-family: 'Marcellus', serif!important;
+    font-size: 20px!important;
+    cursor: context-menu;
+}
+#container-1{
+    height: 70px;
+    width: 100%;
+    font-size:22px;
+    display: flex;
+    background-color: red;
+    /* background:linear-gradient(0deg, white ,#ff4747, red); */
+    position:fixed;
+    /* background-color: transparent;
+    background: transparent linear-gradient(180deg, red,transparent) 0 0 no-repeat padding-box; */
+    /* transition: all .1s ease; */
+    animation-name: k1;
+    animation-duration: 1.8s;
+    animation-iteration-count: 1;
+    animation-fill-mode: alternate;
+    animation-timing-function: ease-out;
+}
+@keyframes k1
+{
+    0%
+    {
+       height: 0px;
+    }
+    /* 25%
+    {
+        height: 15px;
+    }
+    50%
+    {
+        height: 30px;
+    }
+    75%
+    {
+        height: 45px;
+    } */
+    100%
+    {
+        height: 70px;
+    }
+}
+.logo{
+    height: 50px;
+    width: 11%;
+    margin-left: 5%;
+    margin-top: 8px;
+}
+.logo img{
+    height: 50px;
+    width: 160px;
+    animation-name: k2;
+    animation-duration: 1.8s;
+    animation-iteration-count: 1;
+    animation-fill-mode: alternate;
+    animation-timing-function: ease-out;
+}
+@keyframes k2
+{
+    0%
+    {
+       height: 0px;
+    }
+    100%
+    {
+        height: 50px;
+    }
+}
+.navbar{
+    display: flex;
+    width: 82%;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+}
+.navbar li{
+    display: flex;
+    color: white;
+    font-weight: 500;
+    text-shadow: 2px 2px 2px grey;
+}
+.navbar a{
+    color: white;
+    text-decoration:none ;
+}
+.navbar a:hover{
+    color: rgb(219, 219, 219);
+    cursor: pointer;    
+}
+.login{
+    height: 60px;
+    color: white;
+    text-shadow: 2px 2px 2px grey;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation-name: k3;
+    animation-duration: 1.8s;
+    animation-iteration-count: 1;
+    animation-fill-mode: alternate;
+    animation-timing-function: ease-out;
+    margin-top: 5px;
+}
+@keyframes k3
+{
+    0%
+    {
+       height: 0px;
+    }
+    100%
+    {
+        height: 60px;
+    }
+}
+.login:hover{
+    color: rgb(219, 219, 219);
+    cursor: pointer;    
+}
+.login a{
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    text-shadow: 2px 2px 2px grey;
+    /* margin-top: 8px; */
+    font-size: 25px;
+    font-weight: 600;
+    animation-name: k4;
+    animation-duration: 1.8s;
+    animation-iteration-count: 1;
+    animation-fill-mode: alternate;
+    animation-timing-function: ease-out;
+}
+.login:hover a{
+    text-decoration: none;
+    color: white;
+}
+.container-2
+{
+    height: 750px;
+    /* margin-top: 20px; */
+    /* padding-right: 130px; */
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    padding-top: 0px;
+}

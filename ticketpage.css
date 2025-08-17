@@ -1,0 +1,361 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    font-family: 'Marcellus', serif;
+    cursor: context-menu;
+}
+#container-1{
+    height: 70px;
+    width: 100%;
+    font-size:22px;
+    display: flex;
+    background-color: red;
+    /* background:linear-gradient(0deg, white ,#ff4747, red); */
+    position:fixed;
+    /* background-color: transparent;
+    background: transparent linear-gradient(180deg, red,transparent) 0 0 no-repeat padding-box; */
+    /* transition: all .1s ease; */
+    animation-name: k1;
+    animation-duration: 1.8s;
+    animation-iteration-count: 1;
+    animation-fill-mode: alternate;
+    animation-timing-function: ease-out;
+}
+@keyframes k1
+{
+    0%
+    {
+       height: 0px;
+    }
+    /* 25%
+    {
+        height: 15px;
+    }
+    50%
+    {
+        height: 30px;
+    }
+    75%
+    {
+        height: 45px;
+    } */
+    100%
+    {
+        height: 70px;
+    }
+}
+.logo{
+    height: 50px;
+    width: 10%;
+    margin-left: 5%;
+    margin-top: 8px;
+}
+.logo img{
+    height: 50px;
+    width: 150px;
+    animation-name: k2;
+    animation-duration: 1.8s;
+    animation-iteration-count: 1;
+    animation-fill-mode: alternate;
+    animation-timing-function: ease-out;
+}
+@keyframes k2
+{
+    0%
+    {
+       height: 0px;
+    }
+    100%
+    {
+        height: 50px;
+    }
+}
+.navbar{
+    display: flex;
+    width: 70%;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+}
+.navbar li{
+    display: flex;
+    color: white;
+    font-weight: 500;
+    text-shadow: 2px 2px 2px grey;
+}
+.navbar a{
+    color: white;
+    text-decoration:none ;
+}
+.navbar a:hover{
+    color: rgb(219, 219, 219);
+    cursor: pointer;    
+}
+.login{
+    height: 60px;
+    color: white;
+    text-shadow: 2px 2px 2px grey;
+    /* border: 2px solid black; */
+    display: flex;
+    margin-left: 10px;
+    justify-content: center;
+    align-items: center;
+    animation-name: k3;
+    animation-duration: 1.8s;
+    animation-iteration-count: 1;
+    animation-fill-mode: alternate;
+    animation-timing-function: ease-out;
+    margin-top: 5px;
+}
+@keyframes k3
+{
+    0%
+    {
+       height: 0px;
+    }
+    100%
+    {
+        height: 60px;
+    }
+}
+.login:hover{
+    color: rgb(219, 219, 219);
+    cursor: pointer;    
+}
+.login a{
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+}
+.container-2
+{
+    height: 2180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.ticketdetails
+{
+    font-size: 35px;
+    word-spacing: 2px;
+    text-shadow: 2px 2px 2px rgb(174, 174, 174);
+    margin-bottom: 10px;
+}
+.box-1{
+    /* padding: 20px 20px; */
+    border-bottom: 2px solid black;
+    padding-bottom: 15px;
+}
+.box-1 span{
+    color: rgb(0, 147, 0);
+    font-weight: 600;
+    font-size: 20px;
+}
+.book{
+    font-weight: 600;
+    font-size: 25px;
+}
+.ticketbox-1
+{
+    height: 85%;
+    width: 80%;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 0px 10px 0px grey;
+    color: black;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: space-around ;
+    align-items: center; */
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    padding: 20px 20px;
+}
+.smallelement-1{
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    /* border-bottom: 2px solid black; */
+}
+.smallelement-1 span{
+    font-weight: 600;
+}
+.smallelement-2{
+    height: 50px;
+    /* margin-top: 20px; */
+}
+.smallelement-3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    height: 95px;
+}
+.smallbox-2 span{
+    /* border: 2px solid black; */
+    font-weight: 600;
+}
+.smallbox-3{
+    /* border: 2px solid black; */
+    text-align: center;
+}
+.smallbox-3 span{
+    /* border: 2px solid black; */
+    font-weight: 600;
+}
+    /* .smallelement-4{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        justify-content: space-between;
+        height: 50px;
+    } */
+.minibox-4 span{
+    /* border: 2px solid black; */
+    font-weight: 600;
+}
+.smallbox-5 span{
+    /* border: 2px solid black; */
+    font-weight: 600;
+}
+.smallelement-5{
+    /* display: flex;
+    flex-direction: column; */
+    /* align-items: center;
+    justify-content: center; */
+    height: 100px;
+    width: 100%;
+    margin-top: 10px;
+}
+.smallelement-5 span{
+    font-weight: 600;
+}
+.smallelement-6{
+    height: 30px;
+    margin-top: 20px;
+}
+
+
+/* the code for the ticket fare */
+
+/* after editing */
+        .smallbox-4{
+            height:70px;    
+        }
+        .smallbox-4 h1{
+            font-size:30px;    
+        }
+        .container-2 form{
+            display:flex;
+            height:750px;
+            width:100%;
+            justify-content:center;
+            align-items:center;
+        }
+
+/* before edititng */
+.box-2{
+    height: 350px;
+    width: 50%;
+    border-radius: 5px ;
+    /* display: flex;
+    align-items: center; */
+}
+.innerbox-2{
+    height: 100%;
+    width: 75%;
+    /* box-shadow: 0px 0px 10px 0px grey; */
+    border-radius: 5px ;
+    /* padding: 0px 10px; */
+}
+
+.box-4{
+    color: grey;
+    margin: 10px 0px;
+}
+
+.box-6{
+    display: flex;
+    justify-content: space-between;
+    text-decoration: underline;
+    color: red;
+}
+.box-7{
+    display: flex;
+    width: 100%;
+    height: 175px;
+}
+.element-8{
+    width: 80%;
+    margin-top: 20px;
+}
+.element-9{
+    width: 20%;
+    margin-top: 20px;
+}
+.box-8{
+    display: flex;
+}
+.element-10{
+    width: 70%;
+    margin-top: 30px;
+}
+.element-11{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30%;
+    font-size: 25px;
+    font-weight: 600;
+    margin: 30px 0px;
+}
+.smallelement-7{
+    height: 340px;
+}
+.smallelement-7{
+    height: 350px;
+}
+.smallelement-8{
+    margin-top: 50px;
+    height: 40px;
+    font-size: 22px;
+    font-weight: 600;
+}
+.smallelement-9{
+    height: 210px;
+}
+.smallelement-10{
+    height: 160px;
+}
+.smallelement-10 span{
+    font-weight: 600;
+}
+.smallelement-11{
+    height: 430px;
+    margin-top: 30px;
+}
+.smallelement-11 span{
+    font-weight: 600;
+}
+.smallelement-12{
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.smallelement-12 button{
+    color: white;
+    font-size: 18px;
+    background-color: rgb(247, 148, 29);
+    height: 40px;
+    width: 150px;
+    border: none;
+    border-radius: 3px;
+}
+.smallelement-12 button:hover{
+    box-shadow: 0px 0px 10px 0px grey;
+}
